@@ -1,0 +1,17 @@
+flask
+streamlit
+fastapi
+uvicorn
+python-multipart
+requests
+transformers
+torch
+pymupdf
+numpy
+pydantic
+sqlalchemy
+psycopg2-binary
+python-dotenv
+jwt
+passlib[bcrypt]
+python-jose[cryptography]
